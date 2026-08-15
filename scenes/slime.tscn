@@ -50,7 +50,7 @@ script = ExtResource("1_n6pvg")
 position = Vector2(0, -2)
 sprite_frames = SubResource("SpriteFrames_pgcma")
 autoplay = "default"
-frame_progress = 0.8856085
+frame_progress = 0.63407105
 
 [node name="Killzone" parent="." unique_id=27592351 instance=ExtResource("2_n6pvg")]
 
