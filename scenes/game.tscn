@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dmtgr2pjbwnjq" path="res://scenes/platform.tscn" id="3_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://cten2y87p33yg" path="res://scenes/coin.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://bylkyc0y2j3b" path="res://scenes/killzone.tscn" id="5_iywne"]
+[ext_resource type="PackedScene" uid="uid://oeciqc18866j" path="res://scenes/slime.tscn" id="6_p57ef"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
 texture = ExtResource("1_yqjtg")
@@ -280,3 +281,6 @@ position = Vector2(367, 37)
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Platform2" unique_id=371084151]
 libraries/ = SubResource("AnimationLibrary_iywne")
 autoplay = &"move"
+
+[node name="Slime" parent="." unique_id=477099707 instance=ExtResource("6_p57ef")]
+position = Vector2(504, 54)
