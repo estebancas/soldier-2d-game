@@ -15,6 +15,14 @@ run/main_scene="uid://bw5qvygqe6j0f"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://0pe21pj6hmhx"
+
+[autoload]
+
+Music="*uid://c6xqmmp7qyn0j"
+
 [display]
 
 window/stretch/mode="canvas_items"
@@ -48,3 +56,4 @@ move_left={
 
 textures/canvas_textures/default_texture_filter=0
 rendering_device/driver.windows="d3d12"
+textures/vram_compression/import_etc2_astc=true
